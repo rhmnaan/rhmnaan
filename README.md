@@ -41,12 +41,6 @@ Mahasiswa **Teknik Informatika** di **Universitas Trunojoyo Madura** yang suka m
   <img src="https://streak-stats.demolab.com?user=rhmnaan&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
-### 📈 Grafik Kontribusi
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rhmnaan&theme=github-compact&hide_border=true&bg_color=0d1117&color=39d353&line=26a641&point=ffffff" alt="Grafik Aktivitas Rex" />
-</div>
-
 ### 🐍 Contribution Snake
 
 <div align="center">
