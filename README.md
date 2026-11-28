@@ -5,6 +5,7 @@
 Mahasiswa **Teknik Informatika** di **Universitas Trunojoyo Madura** yang suka membangun aplikasi web dari sisi backend sampai tampilan.
 
 [![Portofolio](https://img.shields.io/badge/Lihat_Portofolio-rhmnaan--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://rhmnaan-portfolio.vercel.app)
+![Profile Views](https://komarev.com/ghpvc/?username=rhmnaan&color=2ea44f&style=for-the-badge&label=Profile+Views)
 
 </div>
 
@@ -31,10 +32,30 @@ Mahasiswa **Teknik Informatika** di **Universitas Trunojoyo Madura** yang suka m
 
 ### 📊 GitHub Stats
 
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rhmnaan&show_icons=true&theme=default&hide_border=true" alt="Statistik GitHub Rex" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhmnaan&layout=compact&hide_border=true" alt="Bahasa Terbanyak" />
-</p>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rhmnaan&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Statistik GitHub Rex" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhmnaan&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Bahasa Terbanyak" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rhmnaan&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+### 📈 Grafik Kontribusi
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rhmnaan&theme=github-compact&hide_border=true&bg_color=0d1117&color=39d353&line=26a641&point=ffffff" alt="Grafik Aktivitas Rex" />
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rhmnaan/rhmnaan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rhmnaan/rhmnaan/output/github-snake.svg" />
+    <img alt="Animasi ular memakan grafik kontribusi" src="https://raw.githubusercontent.com/rhmnaan/rhmnaan/output/github-snake-dark.svg" />
+  </picture>
+</div>
 
 ### 📫 Hubungi Saya
 
